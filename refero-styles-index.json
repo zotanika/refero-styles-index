@@ -1,0 +1,1343 @@
+{
+  "source": "https://styles.refero.design",
+  "generatedAt": "2026-05-03",
+  "note": "Lightweight metadata index of Refero Styles brand templates. Use the url field to fetch the full DESIGN.md from the live site.",
+  "license": "Metadata fields (URL, hex codes, font names, mood tags, single-word tokens) are factual data. Refer to refero.design for the full DESIGN.md content.",
+  "count": 30,
+  "brands": [
+    {
+      "name": "ElevenLabs",
+      "url": "https://styles.refero.design/style/031056ff-7af1-46db-8daa-115f731c5d26",
+      "theme": "light",
+      "moodKeywords": [
+        "warm",
+        "light",
+        "serif",
+        "ai",
+        "blueprint",
+        "eggshell",
+        "vellum",
+        "stone"
+      ],
+      "taglineWords": [
+        "architect's",
+        "blueprint",
+        "warm",
+        "vellum",
+        "waldenburg",
+        "weight-300",
+        "headlines",
+        "48px",
+        "with",
+        "-0.02em",
+        "tracking",
+        "anchored"
+      ],
+      "primaryColors": [
+        "#fdfcfc",
+        "#ffffff",
+        "#f5f3f1",
+        "#e5e5e5",
+        "#b1b0b0",
+        "#777169"
+      ],
+      "fonts": [
+        "Waldenburg",
+        "WaldenburgFH",
+        "Inter",
+        "Geist Mono"
+      ],
+      "similar": [
+        "Linear",
+        "Notion",
+        "Vercel",
+        "Anthropic",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Cursor",
+      "url": "https://styles.refero.design/style/4e3b4717-84c8-4599-baaf-a343c3d619b6",
+      "theme": "light",
+      "moodKeywords": [
+        "warm",
+        "clean",
+        "soft",
+        "mono",
+        "technical",
+        "ivory"
+      ],
+      "taglineWords": [
+        "warm",
+        "ivory",
+        "software",
+        "studio."
+      ],
+      "primaryColors": [
+        "#f7f7f4",
+        "#262510",
+        "#7a7974",
+        "#141414",
+        "#e6e5e0",
+        "#f54e00"
+      ],
+      "fonts": [
+        "CursorGothic",
+        "Lato",
+        "EB Garamond",
+        "Type Scale"
+      ],
+      "similar": [
+        "Linear",
+        "Stripe",
+        "OpenAI",
+        "Figma"
+      ]
+    },
+    {
+      "name": "Linear",
+      "url": "https://styles.refero.design/style/90ce5883-bb24-4466-93f7-801cd617b0d1",
+      "theme": "dark",
+      "moodKeywords": [
+        "dark",
+        "serious",
+        "muted",
+        "ai",
+        "gradient",
+        "command"
+      ],
+      "taglineWords": [
+        "midnight",
+        "command",
+        "center:",
+        "dark,",
+        "layered",
+        "interface",
+        "lit",
+        "precise",
+        "accents,",
+        "like",
+        "high-tech",
+        "control"
+      ],
+      "primaryColors": [
+        "#08090a",
+        "#0f1011",
+        "#161718",
+        "#23252a",
+        "#323334",
+        "#383b3f"
+      ],
+      "fonts": [
+        "Inter Variable",
+        "Berkeley Mono",
+        "Type Scale"
+      ],
+      "similar": [
+        "Vercel",
+        "GitHub",
+        "Notion (dark mode)",
+        "Raycast"
+      ]
+    },
+    {
+      "name": "Mercury",
+      "url": "https://styles.refero.design/style/3172cd4d-118a-4a16-a259-6b634d32322e",
+      "theme": "dark",
+      "moodKeywords": [
+        "light",
+        "crisp",
+        "vibrant",
+        "cinematic",
+        "ai",
+        "spacious",
+        "command",
+        "console",
+        "violet"
+      ],
+      "taglineWords": [
+        "mountain",
+        "top",
+        "command",
+        "center"
+      ],
+      "primaryColors": [
+        "#5266eb",
+        "#cdddff",
+        "#171721",
+        "#1e1e2a",
+        "#272735",
+        "#70707d"
+      ],
+      "fonts": [
+        "Type Scale"
+      ],
+      "similar": [
+        "Linear",
+        "Stripe",
+        "Ramp",
+        "Vercel"
+      ]
+    },
+    {
+      "name": "Stripe",
+      "url": "https://styles.refero.design/style/48e5de76-05d5-4c4e-a269-c7c245b291ec",
+      "theme": "light",
+      "moodKeywords": [
+        "light",
+        "clean",
+        "soft",
+        "quiet",
+        "vibrant",
+        "ai",
+        "blueprint",
+        "architectural",
+        "gradient",
+        "grid",
+        "command",
+        "violet"
+      ],
+      "taglineWords": [
+        "architectural",
+        "blueprint",
+        "white",
+        "marble."
+      ],
+      "primaryColors": [
+        "#061b31",
+        "#50617a",
+        "#64748d",
+        "#ffffff",
+        "#f8fafd",
+        "#e5edf5"
+      ],
+      "fonts": [
+        "Type Scale"
+      ],
+      "similar": [
+        "Linear",
+        "Figma",
+        "Vercel",
+        "Notion"
+      ]
+    },
+    {
+      "name": "Apple (v1)",
+      "url": "https://styles.refero.design/style/c9cabb96-32fa-4896-837a-f2497ce1c856",
+      "theme": "light",
+      "moodKeywords": [
+        "cool",
+        "dark",
+        "light",
+        "ai",
+        "gradient",
+        "violet"
+      ],
+      "taglineWords": [
+        "gallery",
+        "wall",
+        "natural",
+        "light",
+        "enormous",
+        "type",
+        "casts",
+        "shadows",
+        "white",
+        "surface,",
+        "color",
+        "enters"
+      ],
+      "primaryColors": [
+        "#1d1d1f",
+        "#707070",
+        "#474747",
+        "#333333",
+        "#f5f5f7",
+        "#ffffff"
+      ],
+      "fonts": [
+        "SF Pro Display",
+        "SF Pro Text",
+        "Type Scale"
+      ],
+      "similar": [
+        "Samsung Galaxy product pages",
+        "Dyson product pages",
+        "Sony product pages",
+        "Teenage Engineering"
+      ]
+    },
+    {
+      "name": "Superhuman",
+      "url": "https://styles.refero.design/style/418b374a-be64-44f0-b17e-1d45308c7e62",
+      "theme": "mixed",
+      "moodKeywords": [
+        "warm",
+        "dark",
+        "glass",
+        "muted",
+        "cinematic",
+        "typographic",
+        "sans",
+        "ai",
+        "cream",
+        "parchment",
+        "violet"
+      ],
+      "taglineWords": [
+        "cinematic",
+        "cockpit",
+        "behind",
+        "warm",
+        "parchment",
+        "productivity",
+        "instrument",
+        "panel",
+        "where",
+        "atmospheric",
+        "photography",
+        "meets"
+      ],
+      "primaryColors": [
+        "#f2f0eb",
+        "#292827",
+        "#ffffff",
+        "#e3e3e2",
+        "#dcd7d3",
+        "#666666"
+      ],
+      "fonts": [
+        "Super Sans VF",
+        "Type Scale"
+      ],
+      "similar": [
+        "Linear",
+        "Notion",
+        "Loom",
+        "Arc Browser"
+      ]
+    },
+    {
+      "name": "monopo saigon",
+      "url": "https://styles.refero.design/style/3e52dd36-6ab1-48c6-bc40-47ef6d33abc2",
+      "theme": "dark",
+      "moodKeywords": [
+        "dark",
+        "minimal",
+        "glass",
+        "organic",
+        "mono",
+        "ai",
+        "gradient"
+      ],
+      "taglineWords": [
+        "shifting",
+        "gradient",
+        "depths",
+        "frosted",
+        "glass"
+      ],
+      "primaryColors": [
+        "#000000",
+        "#ffffff",
+        "#181818",
+        "#6d6d6d",
+        "#636363",
+        "#a0e0ab"
+      ],
+      "fonts": [
+        "Roobert",
+        "Raleway",
+        "Type Scale"
+      ],
+      "similar": [
+        "Stripe",
+        "Apple (services pages)",
+        "Framer",
+        "Spotify (desktop app)"
+      ]
+    },
+    {
+      "name": "Hyperstudio",
+      "url": "https://styles.refero.design/style/8eb9c53e-d69c-497a-b640-610856cf3a60",
+      "theme": "dark",
+      "moodKeywords": [
+        "dark",
+        "light",
+        "minimal",
+        "retro",
+        "futuristic",
+        "crisp",
+        "monochrome",
+        "typographic",
+        "mono",
+        "technical",
+        "ai",
+        "terminal"
+      ],
+      "taglineWords": [
+        "monochrome",
+        "terminal",
+        "with",
+        "amber",
+        "accents.",
+        "the",
+        "design",
+        "feels",
+        "like",
+        "precisely",
+        "coded",
+        "interface,"
+      ],
+      "primaryColors": [
+        "#101010",
+        "#080808",
+        "#f3f3f3",
+        "#ffffff",
+        "#949494",
+        "#333333"
+      ],
+      "fonts": [
+        "Aeonik",
+        "Input",
+        "Type Scale"
+      ],
+      "similar": [
+        "Vercel",
+        "Linear",
+        "Framer",
+        "Stripe"
+      ]
+    },
+    {
+      "name": "Family",
+      "url": "https://styles.refero.design/style/1bcae895-2245-4d33-aa43-1c1e80719554",
+      "theme": "light",
+      "moodKeywords": [
+        "warm",
+        "dark",
+        "light",
+        "playful",
+        "illustrated",
+        "ai",
+        "airy",
+        "cream",
+        "stone"
+      ],
+      "taglineWords": [
+        "pixar",
+        "storyboard",
+        "cream",
+        "paper",
+        "playful",
+        "illustrated",
+        "characters",
+        "inhabit",
+        "warm",
+        "off-white",
+        "world",
+        "where"
+      ],
+      "primaryColors": [
+        "#fbfaf9",
+        "#f2f0ed",
+        "#f8f7f4",
+        "#474645",
+        "#343433",
+        "#121212"
+      ],
+      "fonts": [
+        "Family",
+        "Inter",
+        "Type Scale"
+      ],
+      "similar": [
+        "Lunchbox",
+        "Linear",
+        "Notionforms",
+        "Superhuman",
+        "Raycast"
+      ]
+    },
+    {
+      "name": "Antimetal",
+      "url": "https://styles.refero.design/style/9f9a4a4f-1a27-47ca-a65b-68b9850a84e4",
+      "theme": "mixed",
+      "moodKeywords": [
+        "dark",
+        "light",
+        "editorial",
+        "neon",
+        "craft",
+        "technical",
+        "ai",
+        "blueprint",
+        "dense"
+      ],
+      "taglineWords": [
+        "electric",
+        "storm",
+        "over",
+        "blueprint",
+        "vivid",
+        "neon",
+        "signal",
+        "cutting",
+        "through",
+        "deep",
+        "navy",
+        "atmosphere,"
+      ],
+      "primaryColors": [
+        "#1b2540",
+        "#001033",
+        "#d0f100",
+        "#e0f6ff",
+        "#f8f9fc",
+        "#ffffff"
+      ],
+      "fonts": [
+        "Type Scale"
+      ],
+      "similar": [
+        "Linear",
+        "Vercel",
+        "Incident.io",
+        "Grafana",
+        "Datadog"
+      ]
+    },
+    {
+      "name": "General Intelligence Company",
+      "url": "https://styles.refero.design/style/34baa524-5d5b-4165-bbab-d01f05e6d6b9",
+      "theme": "light",
+      "moodKeywords": [
+        "cool",
+        "dark",
+        "light",
+        "minimal",
+        "clean",
+        "soft",
+        "serif",
+        "sans",
+        "ai",
+        "architectural"
+      ],
+      "taglineWords": [
+        "architectural",
+        "night",
+        "sky"
+      ],
+      "primaryColors": [
+        "#1f1f29",
+        "#0081c0",
+        "#41a1cf",
+        "#000000",
+        "#ffffff",
+        "#fefffc"
+      ],
+      "fonts": [
+        "PPMondwest",
+        "Type Scale"
+      ],
+      "similar": [
+        "Linear",
+        "Anthropic (Cloude)",
+        "Stripe",
+        "Intercom"
+      ]
+    },
+    {
+      "name": "Titan",
+      "url": "https://styles.refero.design/style/964b9215-396b-492c-abec-7bd778d7b1c9",
+      "theme": "light",
+      "moodKeywords": [
+        "warm",
+        "light",
+        "monochrome",
+        "mono",
+        "financial"
+      ],
+      "taglineWords": [
+        "monochrome",
+        "financial",
+        "ledger"
+      ],
+      "primaryColors": [
+        "#111111",
+        "#ffffff",
+        "#f3efeb",
+        "#e9eaeb",
+        "#615e5b",
+        "#d8d3cc"
+      ],
+      "fonts": [
+        "Geist",
+        "Geist Mono",
+        "Type Scale"
+      ],
+      "similar": [
+        "Wealthfront",
+        "Linear",
+        "Stripe",
+        "Kraken"
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://styles.refero.design/style/d469cba4-c448-4a43-a033-883f8bfcdc42",
+      "theme": "light",
+      "moodKeywords": [
+        "warm",
+        "light",
+        "editorial",
+        "soft",
+        "typographic",
+        "serif",
+        "sans",
+        "startup",
+        "ai",
+        "gradient",
+        "ivory",
+        "parchment"
+      ],
+      "taglineWords": [
+        "research",
+        "journal",
+        "printed",
+        "warm",
+        "stone",
+        "authoritative",
+        "typographic",
+        "composition",
+        "where",
+        "word-level",
+        "underlines",
+        "replace"
+      ],
+      "primaryColors": [
+        "#141413",
+        "#faf9f5",
+        "#f0eee6",
+        "#e8e6dc",
+        "#e3dacc",
+        "#b0aea5"
+      ],
+      "fonts": [
+        "Anthropic Sans",
+        "Anthropic Serif",
+        "Anthropic Mono",
+        "Type Scale"
+      ],
+      "similar": [
+        "OpenAI",
+        "DeepMind",
+        "Are.na",
+        "Stripe Press",
+        "Substack"
+      ]
+    },
+    {
+      "name": "Raycast",
+      "url": "https://styles.refero.design/style/3b6a17f0-3bdf-418c-a95e-0b89e5a8b2f8",
+      "theme": "dark",
+      "moodKeywords": [
+        "dark",
+        "light",
+        "glass",
+        "gradient",
+        "terminal",
+        "command",
+        "obsidian"
+      ],
+      "taglineWords": [
+        "obsidian",
+        "command",
+        "terminal",
+        "near-black",
+        "void",
+        "where",
+        "surfaces",
+        "emerge",
+        "like",
+        "backlit",
+        "glass",
+        "panels,"
+      ],
+      "primaryColors": [
+        "#040506",
+        "#07080a",
+        "#111214",
+        "#1b1c1e",
+        "#363739",
+        "#454647"
+      ],
+      "fonts": [
+        "Inter",
+        "GeistMono",
+        "SF Pro Text",
+        "SF Pro"
+      ],
+      "similar": [
+        "Linear",
+        "Vercel",
+        "Arc Browser",
+        "Fig (Withfig)",
+        "Warp Terminal"
+      ]
+    },
+    {
+      "name": "Dia Browser",
+      "url": "https://styles.refero.design/style/b458ca1a-70f0-4f85-b745-f879a4d08457",
+      "theme": "light",
+      "moodKeywords": [
+        "warm",
+        "light",
+        "premium",
+        "glass",
+        "muted",
+        "monochrome",
+        "typographic",
+        "mono",
+        "ai",
+        "gradient",
+        "airy",
+        "centered"
+      ],
+      "taglineWords": [
+        "prism",
+        "white",
+        "stationery",
+        "light",
+        "refracts",
+        "color",
+        "from",
+        "nearly",
+        "monochrome",
+        "surface."
+      ],
+      "primaryColors": [
+        "#000000",
+        "#ffffff",
+        "#f8f8f8",
+        "#efefef",
+        "#d9d9d9",
+        "#636363"
+      ],
+      "fonts": [
+        "ABC Oracle",
+        "Type Scale"
+      ],
+      "similar": [
+        "Arc Browser",
+        "Linear",
+        "Raycast",
+        "Notion",
+        "Perplexity"
+      ]
+    },
+    {
+      "name": "Minimalissimo",
+      "url": "https://styles.refero.design/style/35ff063b-1fcc-48a2-83b3-56da01e23880",
+      "theme": "light",
+      "moodKeywords": [
+        "minimal",
+        "crisp",
+        "ai",
+        "airy"
+      ],
+      "taglineWords": [
+        "white",
+        "gallery",
+        "canvas."
+      ],
+      "primaryColors": [
+        "#000000",
+        "#f5f5f5",
+        "#999999",
+        "#ffffff",
+        "#e0e0e0",
+        "#a1a1a1"
+      ],
+      "fonts": [
+        "GeistSans",
+        "Type Scale"
+      ],
+      "similar": [
+        "AIGA Eye on Design",
+        "The Brand Identity",
+        "Wallpaper",
+        "Dezeen"
+      ]
+    },
+    {
+      "name": "Column",
+      "url": "https://styles.refero.design/style/a76ec6ba-20b3-495c-9d89-1e58281e79e7",
+      "theme": "light",
+      "moodKeywords": [
+        "light",
+        "serious",
+        "glass",
+        "clean",
+        "mono",
+        "technical",
+        "corporate",
+        "ai",
+        "blueprint",
+        "architectural",
+        "spacious",
+        "grid"
+      ],
+      "taglineWords": [
+        "architectural",
+        "blueprint",
+        "white",
+        "marble.",
+        "subtle",
+        "background",
+        "patterns",
+        "convey",
+        "structure",
+        "beneath",
+        "pristine,",
+        "luminous"
+      ],
+      "primaryColors": [
+        "#011821",
+        "#000000",
+        "#ffffff",
+        "#f6f6f8",
+        "#e3e4e8",
+        "#232730"
+      ],
+      "fonts": [
+        "SuisseIntl",
+        "SFMono",
+        "Inter",
+        "SuisseIntlMono"
+      ],
+      "similar": [
+        "Stripe",
+        "Linear",
+        "Ramp",
+        "Mercury"
+      ]
+    },
+    {
+      "name": "Acctual",
+      "url": "https://styles.refero.design/style/aeefc294-a8f7-443d-b76a-538dddc29afe",
+      "theme": "light",
+      "moodKeywords": [
+        "clean",
+        "crisp",
+        "soft",
+        "vibrant",
+        "serif",
+        "sans",
+        "financial",
+        "blueprint",
+        "architectural"
+      ],
+      "taglineWords": [
+        "architectural",
+        "blueprint",
+        "white",
+        "marble.",
+        "precision,",
+        "clarity,",
+        "and",
+        "transparent",
+        "flow",
+        "information."
+      ],
+      "primaryColors": [
+        "#ffffff",
+        "#000000",
+        "#0f0f0f",
+        "#8d8d8d",
+        "#0d111b",
+        "#0098f2"
+      ],
+      "fonts": [
+        "Open Runde",
+        "Caveat",
+        "Inter",
+        "Type Scale"
+      ],
+      "similar": [
+        "Stripe",
+        "Linear",
+        "Mercury Bank",
+        "Pitch"
+      ]
+    },
+    {
+      "name": "Base44",
+      "url": "https://styles.refero.design/style/e869e214-f672-4ac3-bfc2-bd25de7b003b",
+      "theme": "light",
+      "moodKeywords": [
+        "dark",
+        "crisp",
+        "soft",
+        "muted",
+        "vibrant",
+        "technical",
+        "ai",
+        "gradient",
+        "airy"
+      ],
+      "taglineWords": [
+        "softly",
+        "lit",
+        "gradient",
+        "canvas"
+      ],
+      "primaryColors": [
+        "#faf9f7",
+        "#ffffff",
+        "#000000",
+        "#232529",
+        "#324158",
+        "#696f7b"
+      ],
+      "fonts": [
+        "Arial",
+        "Madefor",
+        "Madefor",
+        "Type Scale"
+      ],
+      "similar": [
+        "Stripe",
+        "Linear",
+        "Figma",
+        "Webflow"
+      ]
+    },
+    {
+      "name": "Authkit",
+      "url": "https://styles.refero.design/style/e80231a2-e4d6-406a-a2c9-2e6109679690",
+      "theme": "dark",
+      "moodKeywords": [
+        "dark",
+        "light",
+        "glass",
+        "crisp",
+        "soft",
+        "muted",
+        "ai",
+        "command"
+      ],
+      "taglineWords": [
+        "midnight",
+        "command",
+        "center.",
+        "imagine",
+        "high-tech",
+        "dashboard",
+        "glowing",
+        "softly",
+        "dark",
+        "room,",
+        "with",
+        "frosted"
+      ],
+      "primaryColors": [
+        "#05060f",
+        "#ffffff",
+        "#d8ecf8",
+        "#d1e4fa",
+        "#b6d9fc",
+        "#c7d3ea"
+      ],
+      "fonts": [
+        "Untitled Sans",
+        "Type Scale"
+      ],
+      "similar": [
+        "Vercel",
+        "Linear",
+        "Radix UI",
+        "Stripe (Dashboard)"
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://styles.refero.design/style/dc541737-8bf2-4b31-b729-0352f696e82f",
+      "theme": "light",
+      "moodKeywords": [
+        "editorial",
+        "soft",
+        "sans",
+        "ai",
+        "gradient",
+        "dense"
+      ],
+      "taglineWords": [
+        "blank",
+        "page",
+        "before",
+        "the",
+        "first",
+        "word",
+        "design",
+        "that",
+        "treats",
+        "white",
+        "space",
+        "the"
+      ],
+      "primaryColors": [
+        "#000000",
+        "#e5e7eb",
+        "#f1f1f1",
+        "#666666",
+        "#8f8f8f",
+        "#ffffff"
+      ],
+      "fonts": [
+        "OpenAI Sans",
+        "Type Scale"
+      ],
+      "similar": [
+        "Anthropic",
+        "Linear",
+        "Notion",
+        "Arc Browser (The Browser Company)",
+        "Perplexity AI"
+      ]
+    },
+    {
+      "name": "Hyer Aviation",
+      "url": "https://styles.refero.design/style/f61cf515-ccd5-4494-bdd1-be9fe4d7258c",
+      "theme": "light",
+      "moodKeywords": [
+        "warm",
+        "luxury",
+        "crisp",
+        "bold",
+        "mono",
+        "ai",
+        "command"
+      ],
+      "taglineWords": [
+        "monochromatic",
+        "luxury,",
+        "sharp",
+        "contrast"
+      ],
+      "primaryColors": [
+        "#000d10",
+        "#ffffff",
+        "#8e8e95",
+        "#bc7155"
+      ],
+      "fonts": [
+        "HelveticaNowDisplay",
+        "Type Scale"
+      ],
+      "similar": [
+        "NetJets",
+        "Flexjet",
+        "Stripe",
+        "Apple"
+      ]
+    },
+    {
+      "name": "Gleap",
+      "url": "https://styles.refero.design/style/2eab438d-32cd-40c2-b160-1e4127dac569",
+      "theme": "light",
+      "moodKeywords": [
+        "light",
+        "editorial",
+        "crisp",
+        "soft",
+        "saturated",
+        "serif",
+        "sans",
+        "ai",
+        "spacious",
+        "magenta"
+      ],
+      "taglineWords": [
+        "crisp",
+        "canvas,",
+        "magenta",
+        "highlight"
+      ],
+      "primaryColors": [
+        "#f5f2f0",
+        "#ffffff",
+        "#333333",
+        "#000000",
+        "#d6d6d6",
+        "#bcbcbc"
+      ],
+      "fonts": [
+        "PP Editorial New",
+        "Switzer",
+        "Arial",
+        "Type Scale"
+      ],
+      "similar": [
+        "Cal.com",
+        "Linear",
+        "Pitch",
+        "Vercel"
+      ]
+    },
+    {
+      "name": "All-In-One Salon",
+      "url": "https://styles.refero.design/style/7ad5549e-9baa-4fda-ac43-79d568a86b98",
+      "theme": "light",
+      "moodKeywords": [
+        "light",
+        "neon",
+        "clean",
+        "crisp",
+        "soft",
+        "mono",
+        "violet"
+      ],
+      "taglineWords": [
+        "crisp",
+        "digital",
+        "ledger,",
+        "with",
+        "neon",
+        "highlights",
+        "guiding",
+        "the",
+        "way."
+      ],
+      "primaryColors": [
+        "#ffffff",
+        "#f0f7f6",
+        "#000000",
+        "#e2e2e2",
+        "#cccc25",
+        "#9fa6ff"
+      ],
+      "fonts": [
+        "Basel Grotesk Book",
+        "Basel Classic Book"
+      ],
+      "similar": [
+        "Calendly",
+        "Doodle",
+        "Square Appointments"
+      ]
+    },
+    {
+      "name": "Contractbook",
+      "url": "https://styles.refero.design/style/fbc60c55-da20-4684-a279-0ed86590272e",
+      "theme": "light",
+      "moodKeywords": [
+        "light",
+        "playful",
+        "geometric",
+        "clean",
+        "soft",
+        "bold",
+        "vibrant",
+        "spacious"
+      ],
+      "taglineWords": [
+        "playful",
+        "professionalism,",
+        "high-contrast",
+        "clarity."
+      ],
+      "primaryColors": [
+        "#1a1a1a",
+        "#ffffff",
+        "#f7f7f3",
+        "#f0f0ec",
+        "#000000",
+        "#d4d4d0"
+      ],
+      "fonts": [
+        "Abcwhyte",
+        "Type Scale"
+      ],
+      "similar": [
+        "Typeform",
+        "Slack",
+        "PandaDoc"
+      ]
+    },
+    {
+      "name": "Augen Pro",
+      "url": "https://styles.refero.design/style/0f7da1b2-9d06-4ef5-b5a8-ef7f92e57ab2",
+      "theme": "light",
+      "moodKeywords": [
+        "minimal",
+        "monochrome",
+        "mono",
+        "technical",
+        "ai",
+        "blueprint",
+        "architectural"
+      ],
+      "taglineWords": [
+        "architectural",
+        "blueprint",
+        "white",
+        "marble.",
+        "every",
+        "element",
+        "immaculately",
+        "placed",
+        "against",
+        "pristine,",
+        "bright",
+        "background,"
+      ],
+      "primaryColors": [
+        "#0f1012",
+        "#f2f2f4",
+        "#fdfdfd",
+        "#868788",
+        "#8f8f8f",
+        "#020201"
+      ],
+      "fonts": [
+        "PP Neue Montreal",
+        "PP Neue Montreal",
+        "Type Scale"
+      ],
+      "similar": [
+        "Apple",
+        "Linear",
+        "Braintrust"
+      ]
+    },
+    {
+      "name": "Apple (v2)",
+      "url": "https://styles.refero.design/style/a48ef430-8c6a-42d8-8c53-ab7bb43cf33b",
+      "theme": "light",
+      "moodKeywords": [
+        "minimal",
+        "editorial",
+        "premium",
+        "crisp",
+        "vibrant",
+        "saturated",
+        "monochrome",
+        "craft",
+        "serif",
+        "sans",
+        "mono"
+      ],
+      "taglineWords": [
+        "precise",
+        "canvas,",
+        "vivid",
+        "product.",
+        "stark",
+        "white",
+        "presentation",
+        "surface",
+        "designed",
+        "make",
+        "premium",
+        "product"
+      ],
+      "primaryColors": [
+        "#1d1d1f",
+        "#6b6c6c",
+        "#ffffff",
+        "#f3f6f6",
+        "#cccfcf",
+        "#313131"
+      ],
+      "fonts": [
+        "SF Pro Text",
+        "SF Pro Display",
+        "Arial",
+        "Type Scale"
+      ],
+      "similar": [
+        "Google (Material Design)",
+        "Stripe",
+        "Samsung (product pages)",
+        "Microsoft (Surface line pages)"
+      ]
+    },
+    {
+      "name": "Duolingo",
+      "url": "https://styles.refero.design/style/7088d695-362b-4e09-b325-fa8136d4f350",
+      "theme": "light",
+      "moodKeywords": [
+        "clean",
+        "vibrant",
+        "colorful",
+        "craft",
+        "ai",
+        "playground"
+      ],
+      "taglineWords": [
+        "playground",
+        "starter",
+        "kit"
+      ],
+      "primaryColors": [
+        "#58cc02",
+        "#1cb0f6",
+        "#d7ffb8",
+        "#ffc700",
+        "#a570ff",
+        "#cc348d"
+      ],
+      "fonts": [
+        "Type Scale"
+      ],
+      "similar": [
+        "Headspace",
+        "Kahoot!",
+        "Mailchimp",
+        "Discord"
+      ]
+    },
+    {
+      "name": "Perplexity AI",
+      "url": "https://styles.refero.design/style/81afaa5c-73ac-4ef4-9a99-296da325ea6c",
+      "theme": "light",
+      "moodKeywords": [
+        "dark",
+        "saturated",
+        "ai",
+        "ivory"
+      ],
+      "taglineWords": [
+        "ivory",
+        "desk,",
+        "graphite",
+        "tools",
+        "pristine,",
+        "brightly",
+        "lit",
+        "workspace",
+        "filled",
+        "with",
+        "essential",
+        "gray"
+      ],
+      "primaryColors": [
+        "#000000",
+        "#ffffff",
+        "#faf8f5",
+        "#92918b",
+        "#72706b",
+        "#27251e"
+      ],
+      "fonts": [
+        "Type Scale"
+      ],
+      "similar": [
+        "Notion",
+        "Linear",
+        "ChatGPT"
+      ]
+    }
+  ]
+}
